@@ -1,0 +1,5 @@
+const Person = require("./person")
+const bob = new Person()
+console.log(bob.age)
+console.log("name:" + bob.name)
+console.log(`age: ${bob.age}`)
